@@ -1,0 +1,10 @@
+.git
+__pycache__
+*.pyc
+.env
+plots/
+*.png
+model.ipynb
+Report.md
+README.md
+AWS_DEPLOYMENT_STEPS.md

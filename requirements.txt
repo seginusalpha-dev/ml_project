@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+requests
+tqdm
+python-dotenv
+urllib3
+fastapi
+uvicorn
